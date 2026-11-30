@@ -148,4 +148,13 @@ console.log(`
     ${protectorAcuosoNegro.price},
     ${protectorAcuosoNegro.stock},
     ${protectorAcuosoNegro.featured}
-    `)
+`)
+console.log(`
+    productos cargados
+    ${autopolishLimpiador.id},
+    ${autopolishLimpiador.name},
+    ${autopolishLimpiador.category},
+    ${autopolishLimpiador.price},
+    ${autopolishLimpiador.stock},
+    ${autopolishLimpiador.featured}
+`)

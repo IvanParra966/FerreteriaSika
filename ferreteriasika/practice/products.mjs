@@ -158,3 +158,4 @@ console.log(`
     ${autopolishLimpiador.stock},
     ${autopolishLimpiador.featured}
 `)
+    `)

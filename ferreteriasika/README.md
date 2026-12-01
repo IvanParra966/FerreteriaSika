@@ -6,10 +6,6 @@ Catálogo online de SikaFer. Equipo: Ivan Parra y Facundo Levy.
 
 https://ferreteria-sika.vercel.app
 
-## Web 
-
-https://ferreteria-sika.vercel.app
-
 
 ### Como levantar el proyecto
 
